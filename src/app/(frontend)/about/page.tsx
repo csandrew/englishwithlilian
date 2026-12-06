@@ -31,7 +31,7 @@ export default function AboutPage() {
       <section className="bg-uk-navy py-16 text-center text-uk-white">
         <div className="container-custom">
           <h1 className="mb-2 text-gray-100 text-4xl font-bold">My Story</h1>
-          <p className="text-grey-300">15 years of helping learners excel in speaking English with confidence</p>
+          <p className="text-grey-300">15+ years of helping learners excel in IELTS & TOEFL speaking English with confidence</p>
         </div>
       </section>
 
@@ -53,7 +53,7 @@ export default function AboutPage() {
             </h2>
 
             <p className="mb-4 leading-relaxed text-grey-600">
-              I have <strong className="text-uk-navy">15 years of experience</strong>{" "}
+              I have <strong className="text-uk-navy">15+ years of experience</strong>{" "}
               teaching English as a foreign language. Over the years, I&apos;ve worked with
               students from countries across <strong>Asia, Europe, South America, and
               West and Central Africa</strong> — each with different goals, backgrounds,

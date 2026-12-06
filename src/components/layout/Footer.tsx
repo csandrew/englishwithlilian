@@ -29,7 +29,7 @@ export default function Footer() {
 
             </Link>
             <p className="text-grey-400 text-sm leading-relaxed max-w-sm mb-8">
-              Personalized English lessons. Helping ambitious learners across Asia, Europe, South America, and Africa speak with confidence — including IELTS & TOEFL preparation.
+             With 15+ years of teaching experience, I help students worldwide prepare for IELTS and TOEFL through personalized online lessons.
             </p>
 
             {/* Social Icons */}
